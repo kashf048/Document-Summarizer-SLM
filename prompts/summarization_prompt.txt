@@ -1,0 +1,8 @@
+Summarize the following text efficiently.
+Focus on key points and avoid unnecessary details.
+Use bullet points for the summary.
+
+Text:
+{text}
+
+Summary:
